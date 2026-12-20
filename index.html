@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNHINGED CHESS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>UNHINGED CHESS</h1>
+  <p class="tag">normal chess. normal board. nothing weird.</p>
+</header>
+<main>
+  <section class="board-wrap">
+    <div id="board" class="board"></div>
+    <div id="overlay" class="overlay hidden">
+      <h2 id="ovTitle"></h2>
+      <p id="ovText"></p>
+      <button id="ovBtn" class="pink">REMATCH</button>
+    </div>
+    <div id="promo" class="overlay hidden">
+      <p>Promote your pawn to:</p>
+      <div class="promo-btns">
+        <button data-promo="q"><b>&#9819;</b><span>QUEEN<br>(obviously)</span></button>
+        <button data-promo="r"><b>&#9820;</b><span>ROOK<br>(angry tower)</span></button>
+        <button data-promo="b"><b>&#9821;</b><span>BISHOP<br>(holy)</span></button>
+        <button data-promo="n"><b>&#9822;</b><span>KNIGHT<br>(horse)</span></button>
+      </div>
+    </div>
+  </section>
+  <aside class="panel">
+    <div id="ticker" class="ticker">Welcome to UNHINGED CHESS. Please remain calm.</div>
+    <div class="status"><span id="turnDot" class="dot w"></span><span id="status">Your move.</span></div>
+    <div class="meter-wrap">
+      <label>UNHINGED-O-METER</label>
+      <div class="meter"><div id="meterFill"></div></div>
+    </div>
+    <div class="controls">
+      <button id="btnWhite">Play as White</button>
+      <button id="btnBlack">Play as Black</button>
+      <button id="btn2p" class="pink">2 Players</button>
+      <button id="btnUndo">Undo</button>
+      <button id="btnSound">Sound: ON</button>
+      <button id="btnDuck">&#129414; Release the duck</button>
+    </div>
+  </aside>
+</main>
+<div id="fx"></div>
+<script src="engine.js"></script>
+<script src="ai.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
