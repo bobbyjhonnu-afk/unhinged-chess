@@ -17,7 +17,7 @@ Or host the folder anywhere that serves static files (GitHub Pages works).
 - **Real online multiplayer**: click **Create online game**, share the 4-letter room code, the friend types it and clicks **Join**. Host plays White, guest plays Black. Moves, board, ticker and chaos events sync live over a WebRTC data channel (PeerJS public broker, no account, no signup). If you leave, the room closes.
 - **Free Move mode**: toggle **Free Move: ON** and you can pick up any black or white piece and drop it on any square. Capture your own pieces. Capture the enemy king to win ("KINGNAPPED!"). In online rooms the host controls this setting, and both players may move any piece.
 - **BRILLIANT!!! / BLUNDER!!!**: every move gets judged. A big swing for you pops **BRILLIANT!!!** or **NICE MOVE**; a big swing against you pops **BLUNDER!!!** or **INACCURACY**. Judged with the same engine that plays the computer.
-- **LABSODSID EXISTS**: Labsodsid can show up as an unhinged event, via the **\ud83d\udc41\ufe0f Labsodsid** button, or by typing `labsodsid` on your keyboard.
+- **LABSODSID EXISTS**: Labsodsid can show up as an unhinged event, via the **👁️ Labsodsid** button, or by typing `labsodsid` on your keyboard.
 - Undo button (host only in online rooms).
 - An **Unhinged-O-Meter** that fills up as you move, capture, check, promote and get judged. At 100% the board has an unhinged event.
 - A ticker that comments on every move and never says anything useful.
