@@ -10,10 +10,12 @@
 <header>
   <h1>UNHINGED CHESS</h1>
   <p class="tag">normal chess. normal board. nothing weird.</p>
+  <p class="lab-hint">psst: type <b>labsodsid</b></p>
 </header>
 <main>
   <section class="board-wrap">
     <div id="board" class="board"></div>
+    <div id="verdict" class="verdict"></div>
     <div id="overlay" class="overlay hidden">
       <h2 id="ovTitle"></h2>
       <p id="ovText"></p>
@@ -36,19 +38,35 @@
       <label>UNHINGED-O-METER</label>
       <div class="meter"><div id="meterFill"></div></div>
     </div>
+    <div class="online">
+      <h3>PLAY ONLINE (REAL MULTIPLAYER)</h3>
+      <button id="btnHost">Create online game</button>
+      <div class="join-row">
+        <input id="roomInput" maxlength="6" placeholder="ROOM CODE" autocomplete="off" spellcheck="false" aria-label="Room code">
+        <button id="btnJoin">Join</button>
+      </div>
+      <div class="mp-status"><span id="mpStatus">Play with a friend far away. Share a room code.</span> <span class="mp-code">CODE: <b id="mpCode">----</b></span></div>
+    </div>
     <div class="controls">
       <button id="btnWhite">Play as White</button>
       <button id="btnBlack">Play as Black</button>
       <button id="btn2p" class="pink">2 Players</button>
       <button id="btnUndo">Undo</button>
+      <button id="btnFree">Free Move: OFF</button>
       <button id="btnSound">Sound: ON</button>
       <button id="btnDuck">&#129414; Release the duck</button>
+      <button id="btnLab">&#128065;&#65039; Labsodsid</button>
     </div>
   </aside>
 </main>
 <div id="fx"></div>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js"></script>
 <script src="engine.js"></script>
 <script src="ai.js"></script>
+<script src="fx.js"></script>
+<script src="content.js"></script>
+<script src="extras.js"></script>
+<script src="online.js"></script>
 <script src="game.js"></script>
 </body>
 </html>
